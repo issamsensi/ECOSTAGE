@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion et Création de Compte</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container" id="register-container">
+            <h2>Créer un Compte</h2>
+            <form action="login.php" method="POST">
+                <input type="text" name="username" placeholder="Nom d'utilisateur" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Mot de passe" minlength="8" required>
+                <button type="submit" name="register">Créer un Compte</button>
+            </form>
+            <p>Vous avez déjà un compte ? <span id="show-login">Se connecter</span></p>
+        </div>
+        <div class="form-container" id="login-container">
+            <h2>Se Connecter</h2>
+            <form action="login.php" method="POST">
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Mot de passe" required>
+                <button type="submit" name="login">Se Connecter</button>
+            </form>
+            <p>Pas de compte ? <span id="show-register">Créer un Compte</span></p>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Téléchargement du Produit</title>
+    <link rel="stylesheet" href="partage.css">
+</head>
+<body>
+    <header>
+        <h1>Télécharger un Nouveau Produit</h1>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <form id="product-form" action="partage.php" method="post" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="product-name">Nom du Produit :</label>
+                    <input type="text" id="product-name" name="product-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="product-description">Description du Produit :</label>
+                    <textarea id="product-description" name="product-description" rows="5" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="product-price">Prix :</label>
+                    <input type="number" id="product-price" name="product-price" min="0" required>
+                </div>
+                <div class="form-group">
+                    <!--<label for="category">Catégorie du produit :</label>
+                    <input type="radio" name="category" value="Laptops & Computers">Laptops & Computers<br>
+                    <input type="radio" name="category" value="Smartphones & Tablets">Smartphones & Tablets<br>
+                    <input type="radio" name="category" value="Gaming consoles">Gaming consoles<br>
+                    <input type="radio" name="category" value="Wearable Technology">Wearable Technology<br>
+                    <input type="radio" name="category" value="Smart Home Devices">Smart Home Devices<br>-->
+                    <select id="category" name="category" required>
+                        <option value="Laptops & Computers">Laptops & Computers</option>
+                        <option value="Smartphones & Tablets">Smartphones & Tablets</option>
+                        <option value="Gaming consoles">Smartphones & Tablets</option>
+                        <option value="Wearable Technology">Wearable Technology</option>
+                        <option value="Smart Home Devices">Smart Home Devices</option>
+                    </select> 
+                </div>
+                <div class="form-group">
+                    <label for="product-image">Télécharger l'image du produit :</label>
+                    <input type="file" id="product-image" name="product-image" accept="image/*">
+                </div>
+                <div class="form-group">
+                    <label for="product-image-url">Ou insérer le lien de l'image :</label>
+                    <input type="url" id="product-image-url" name="product-image-url">
+                </div>
+                <button type="submit" class="submit-button">Télécharger le Produit</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>Tous droits réservés &copy; 2024</p>
+    </footer>
+
+    <script src="partage.js"></script>
+</body>
+</html>
